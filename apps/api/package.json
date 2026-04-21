@@ -1,0 +1,11 @@
+{
+  "name": "api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "fastify": "^5.8.5"
+  }
+}
