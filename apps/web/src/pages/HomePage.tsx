@@ -5,12 +5,19 @@ export default function HomePage() {
       <p>AI-assisted issue triage platform</p>
 
       <section style={{ marginTop: '24px' }}>
-        <h2>Current status</h2>
+        <h2>What works now</h2>
         <ul>
-          <li>Frontend is running</li>
-          <li>API is running</li>
-          <li>Worker is running</li>
+          <li>React frontend is running</li>
+          <li>Fastify API is running</li>
+          <li>Worker app is running</li>
+          <li>Ticket list route exists</li>
+          <li>Create ticket route exists</li>
         </ul>
+      </section>
+
+      <section style={{ marginTop: '24px' }}>
+        <h2>Next steps</h2>
+        <p>Next we will connect tickets to a real database.</p>
       </section>
     </main>
   );

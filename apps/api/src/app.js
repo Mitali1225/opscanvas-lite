@@ -1,4 +1,5 @@
 import Fastify from 'fastify';
+import { ticketRoutes } from './routes/tickets.js';
 
 export function buildApp() {
   const app = Fastify({
@@ -9,12 +10,7 @@ export function buildApp() {
     return { status: 'ok' };
   });
 
-  app.get('/tickets', async () => {
-    return {
-      tickets: [],
-      message: 'Ticket route placeholder'
-    };
-  });
+  app.register(ticketRoutes);
 
   return app;
 }

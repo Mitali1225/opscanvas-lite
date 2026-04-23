@@ -15,6 +15,13 @@ OpsCanvas Lite is an AI-assisted issue triage platform.
 - placeholder tickets route added
 - shared packages started
 
+### Day 3
+- in-memory ticket data added
+- GET /tickets created
+- GET /tickets/:id created
+- POST /tickets created
+- ticket routes moved into separate file
+
 ## Apps
 
 - `apps/web` - frontend
