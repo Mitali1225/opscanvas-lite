@@ -1,16 +1,8 @@
-import Fastify from 'fastify';
+import { buildApp } from './app.js';
 
-const app = Fastify({
-  logger: true
-});
-
-// Health check route
-app.get('/health', async () => {
-  return { status: 'ok' };
-});
-
-// Start server
 const start = async () => {
+  const app = buildApp();
+
   try {
     await app.listen({
       port: 3000,
@@ -18,7 +10,6 @@ const start = async () => {
     });
 
     console.log('API running at http://localhost:3000');
-
   } catch (err) {
     app.log.error(err);
     process.exit(1);

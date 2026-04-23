@@ -1,0 +1,6 @@
+export const TICKET_STATUS = {
+  OPEN: 'OPEN',
+  IN_REVIEW: 'IN_REVIEW',
+  TRIAGED: 'TRIAGED',
+  CLOSED: 'CLOSED'
+};
