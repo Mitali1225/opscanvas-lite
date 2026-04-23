@@ -1,6 +1,6 @@
-# OpsCanvas Lite
+# IssueForge
 
-OpsCanvas Lite is an AI-assisted issue triage platform.
+IssueForge is an AI-assisted issue triage platform.
 
 ## Current progress
 
